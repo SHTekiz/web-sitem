@@ -1,0 +1,83 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+margin:0px;
+padding:0px;
+}
+#sayfa{
+width:1000px;
+margin:0 auto;
+
+}
+#ust{
+width:1000px;
+height:85px;
+background-image:url(images/ust-arka.jpg);
+}
+#logo{
+width:130px;
+height:55px;
+margin-left:435px;
+padding-top:15px;
+
+}
+#menu{
+width:640px;
+margin:0 auto;
+
+}
+#menu ul{
+	list-style-type:none;}
+#menu ul li{float:left;}
+#menu ul li a{
+	display:block;
+	text-decoration:none;
+	width:100px;
+	height:40px;
+	line-height:40px;
+	background-color:#144879;
+	color:#fff;
+	margin:6px;
+	font-size:16px;
+	text-align:center;
+	font-weight:bold;
+	border-radius:10px;}
+#menu ul li a:hover{
+	background-color:#91A99C;
+	color:#144879;
+	}
+#banner{
+width:800px;
+	height:343px;
+	margin-left:auto;
+	margin-right:auto;
+}
+#banner img{
+	
+	border-radius:30px;
+	margin-top:30px;
+	}
+	#icerik{
+		margin-top:120px;
+		margin-bottom:35px;
+height:300px;
+width:800px;
+margin-left:auto;
+margin-right:auto;
+
+}
+#icerik img{
+	border-radius:30px;}
+#alt{
+
+height:100px;
+background-image:url(images/alt.jpg);
+background-repeat:repeat-x;
+line-height:100px;
+text-align:center;
+color:#fff;
+font-style:italic;
+font-weight:bold;
+font-size:16px;
+}
+
